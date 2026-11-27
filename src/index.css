@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Amatic SC", cursive, sans-serif;
+  --font-subtitle: "Josefin Sans", sans-serif;
+  --font-sans: "Nunito Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Paleta Oficial MinhArte Handmade */
+  --color-azul-nevoa: #B5DCE6;
+  --color-azul-suave: #9DC3E4;
+  --color-azul-acinzentado: #839FB6;
+  --color-azul-turquesa: #5FCAE8;
+  --color-pessego: #EECAB9;
+  --color-salmao-claro: #F9B5A5;
+  --color-rosa-pastel: #F9AFAD;
+  --color-rosa-queimado: #CE8381;
+  --color-preto-suave: #171717;
+  --color-branco: #FFFFFF;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FFFFFF;
+    color: #171717;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: 0.02em;
+  }
+
+  .font-subtitle {
+    font-family: var(--font-subtitle);
+  }
+
+  button, a, input, select, textarea {
+    &:focus-visible {
+      outline: 2px solid #5FCAE8;
+      outline-offset: 2px;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Superfície respirável com textura artesanal subtil */
+.craft-surface {
+  background-color: #FFFFFF;
+  background-image: radial-gradient(rgba(131, 159, 182, 0.08) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

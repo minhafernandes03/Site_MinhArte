@@ -1,0 +1,8 @@
+{
+  "name": "MinhArte Handmade",
+  "description": "Loja online de produtos artesanais de croché boho minimalista: amigurumis, santinhas, flores de croché e decoração para casa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
